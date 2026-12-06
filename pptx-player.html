@@ -189,8 +189,9 @@
 
   <script>
     const params = new URLSearchParams(location.search);
-    const BOOK_KEY = (params.get('book') || 'lh1').toLowerCase() === 'lh2' ? 'lh2' : 'lh1';
-    const SERIES_TITLE = BOOK_KEY === 'lh2' ? 'LITTLE HANDS 2' : 'LITTLE HANDS 1';
+    const rawBook = (params.get('book') || 'lh1').toLowerCase();
+    const BOOK_KEY = (rawBook === 'lh2' || rawBook === 'lh3') ? rawBook : 'lh1';
+    const SERIES_TITLE = BOOK_KEY === 'lh3' ? 'LITTLE HANDS 3' : (BOOK_KEY === 'lh2' ? 'LITTLE HANDS 2' : 'LITTLE HANDS 1');
     const BASE = `media/preschool/${BOOK_KEY}-slides/`;
     const KAWAII_BASE = "media/preschool/lh1-slides/kawaii/";
     const PPTX_BASE = `media/preschool/${BOOK_KEY}-pptx/`;
@@ -262,16 +263,50 @@
           words:[["bathroom","/ˈbæθ.ruːm/"],["bedroom","/ˈbed.ruːm/"],["kitchen","/ˈkɪtʃ.ən/"],["living room","/ˈlɪv.ɪŋ ruːm/"]],
           sp_q:"Where is Mom?", sp_stem:"She's in the", sp_ex:["In the bathroom.","She's in the bedroom.","In the kitchen.","In the living room."],
           soc_q:"Good night.", soc_a:"Good night!", odd:{u:7,w:"star",label:"star"} }
+      ],
+      lh3: [
+        { num:1, slug:"My_Feelings", title:"My Feelings", prim:"#EF5350", dark:"#B71C1C", bg:"#FFF5F5", hi:"#FFE082",
+          words:[["happy","/ˈhæp.i/"],["sad","/sæd/"],["angry","/ˈæŋ.ɡri/"],["sleepy","/ˈsliː.pi/"]],
+          sp_q:"Are you sad?", sp_stem:"Yes, I'm", sp_ex:["I'm happy.","Yes, I'm sad.","I'm angry.","I'm sleepy."],
+          soc_q:"Happy birthday!", soc_a:"Thank you.", odd:{u:2,w:"bag",label:"bag"} },
+        { num:2, slug:"My_Things", title:"My Things", prim:"#1E88E5", dark:"#0D47A1", bg:"#F2F8FF", hi:"#FFE082",
+          words:[["bag","/bæɡ/"],["eraser","/ɪˈreɪ.sər/"],["pencil","/ˈpen.səl/"],["ruler","/ˈruː.lər/"]],
+          sp_q:"Is this your bag?", sp_stem:"Yes, it is.", sp_ex:["It's my bag.","It's my eraser.","It's my pencil.","It's my ruler."],
+          soc_q:"Where is the eraser?", soc_a:"Here it is.", odd:{u:1,w:"happy",label:"happy"} },
+        { num:3, slug:"Tick_Tock_Time", title:"Tick Tock Time", prim:"#EC407A", dark:"#880E4F", bg:"#FFF4F8", hi:"#FFE082",
+          words:[["3 o'clock","/θriː əˈklɑːk/"],["6 o'clock","/sɪks əˈklɑːk/"],["8 o'clock","/eɪt əˈklɑːk/"],["12 o'clock","/twelv əˈklɑːk/"]],
+          sp_q:"What time is it?", sp_stem:"It's", sp_ex:["It's 3 o'clock.","It's 6 o'clock.","It's 8 o'clock.","It's 12 o'clock."],
+          soc_q:"Wake up!", soc_a:"OK.", odd:{u:2,w:"pencil",label:"pencil"} },
+        { num:4, slug:"Lunch_Time", title:"Lunch Time", prim:"#FB8C00", dark:"#E65100", bg:"#FFF8F0", hi:"#FFF59D",
+          words:[["pizza","/ˈpiːt.sə/"],["noodles","/ˈnuː.dəlz/"],["milk","/mɪlk/"],["ice cream","/ˈaɪs kriːm/"]],
+          sp_q:"What do you want?", sp_stem:"I want", sp_ex:["I want pizza.","I want noodles.","I want milk.","I want ice cream."],
+          soc_q:"I'm hungry.", soc_a:"Me too.", odd:{u:2,w:"bag",label:"bag"} },
+        { num:5, slug:"My_Pets", title:"My Pets", prim:"#43A047", dark:"#1B5E20", bg:"#F3FBF4", hi:"#FFF59D",
+          words:[["cat","/kæt/"],["dog","/dɔːɡ/"],["rabbit","/ˈræb.ɪt/"],["turtle","/ˈtɜːr.təl/"]],
+          sp_q:"Do you have a pet?", sp_stem:"Yes, I have a", sp_ex:["I have a cat.","I have a dog.","Yes, I have a rabbit.","I have a turtle."],
+          soc_q:"I like dogs.", soc_a:"Me too.", odd:{u:4,w:"pizza",label:"pizza"} },
+        { num:6, slug:"Fun_Actions", title:"Fun Actions", prim:"#8E24AA", dark:"#4A148C", bg:"#FAF3FC", hi:"#FFE082",
+          words:[["dancing","/ˈdæn.sɪŋ/"],["jumping","/ˈdʒʌm.pɪŋ/"],["running","/ˈrʌn.ɪŋ/"],["singing","/ˈsɪŋ.ɪŋ/"]],
+          sp_q:"What are you doing?", sp_stem:"I'm", sp_ex:["I'm dancing.","I'm jumping.","I'm running.","I'm singing."],
+          soc_q:"Let's play together.", soc_a:"OK!", odd:{u:5,w:"cat",label:"cat"} },
+        { num:7, slug:"My_Clothes", title:"My Clothes", prim:"#F9A825", dark:"#E65100", bg:"#FFFBF0", hi:"#FFE082",
+          words:[["T-shirt","/ˈtiː.ʃɜːrt/"],["jacket","/ˈdʒæk.ɪt/"],["pants","/pænts/"],["shoes","/ʃuːz/"]],
+          sp_q:"What are you wearing?", sp_stem:"I'm wearing", sp_ex:["I'm wearing a T-shirt.","I'm wearing a jacket.","I'm wearing pants.","I'm wearing shoes."],
+          soc_q:"What's your favorite color?", soc_a:"It's blue.", odd:{u:5,w:"dog",label:"dog"} },
+        { num:8, slug:"My_Room", title:"My Room", prim:"#00897B", dark:"#004D40", bg:"#F1FAF9", hi:"#FFF59D",
+          words:[["in","/ɪn/"],["on","/ɑːn/"],["under","/ˈʌn.dər/"],["vase","/veɪs/"]],
+          sp_q:"Where is the flower?", sp_stem:"It's in the", sp_ex:["It's in the box.","It's on the box.","It's under the box.","It's in the vase."],
+          soc_q:"Oops, I'm sorry.", soc_a:"That's OK.", odd:{u:7,w:"shoes",label:"shoes"} }
       ]
     };
     const UNITS = UNITS_BY_BOOK[BOOK_KEY];
     document.title = `${SERIES_TITLE} — Interactive Slide Player | Tài Liệu Elite English`;
 
     const TRANS = {1:'tr-zoom',5:'tr-push',6:'tr-push',7:'tr-push',8:'tr-push',11:'tr-circle',13:'tr-circle',22:'tr-push',28:'tr-circle'};
-    const wSlug = (w) => w.replace(/\s+/g, '_');
+    const wSlug = (w) => w.replace(/'/g, '').replace(/\s+/g, '_');
     const ic = (uNum, w) => `${BASE}icons/U${uNum}_${wSlug(w)}.png`;
     const kw = (f) => `${KAWAII_BASE}${f}`;
-    const au = (f) => `${BASE}audio/${f.replace(/\s+/g, '_')}`;
+    const au = (f) => `${BASE}audio/${f.replace(/'/g, '').replace(/\s+/g, '_')}`;
 
     let curAudio = null;
     function playAud(fname, e) {
