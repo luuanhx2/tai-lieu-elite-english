@@ -102,6 +102,10 @@ window.FLIPBOOK_DATA = {
       { unit: "Unit 06", topic: "Colorful Fruits", words: "apples · bananas · oranges · watermelons", page: 51, slides: 28, file: "media/preschool/lh1-pptx/Unit_06_Colorful_Fruits_28_Slides.pptx" },
       { unit: "Unit 07", topic: "My Actions", words: "clap · dance · jump · run", page: 59, slides: 28, file: "media/preschool/lh1-pptx/Unit_07_My_Actions_28_Slides.pptx" },
       { unit: "Unit 08", topic: "Fun Toys", words: "boat · bus · plane · train", page: 67, slides: 28, file: "media/preschool/lh1-pptx/Unit_08_Fun_Toys_28_Slides.pptx" }
+    ], speakingTests: [
+      { num: 1, range: "Units 1–3", topics: "My Classroom · Fun Colors · My Family", qs: 4, file: "media/preschool/speaking-tests/LH1_Speaking_Test_1_Units_1-3.pptx" },
+      { num: 2, range: "Units 4–6", topics: "Farm Animals · My Face · Colorful Fruits", qs: 5, file: "media/preschool/speaking-tests/LH1_Speaking_Test_2_Units_4-6.pptx" },
+      { num: 3, range: "Units 7–8 (Final)", topics: "My Actions · Fun Toys · Final Review", qs: 7, file: "media/preschool/speaking-tests/LH1_Speaking_Test_3_Units_7-8_Final.pptx" }
     ], pageAudio: {
       4:  [{ top: 10, label: "Theme Song — Little Hands", src: "media/preschool/lh1/LH1_Theme_Song.mp3" }],
       // Unit 1: My Classroom (p.5-10)
@@ -180,6 +184,10 @@ window.FLIPBOOK_DATA = {
       { unit: "Unit 06", topic: "Zoo Animals", words: "bears · elephants · giraffes · lions", page: 51, slides: 28, file: "media/preschool/lh2-pptx/Unit_06_Zoo_Animals_28_Slides.pptx" },
       { unit: "Unit 07", topic: "Fun Shapes", words: "circle · square · star · triangle", page: 55, slides: 28, file: "media/preschool/lh2-pptx/Unit_07_Fun_Shapes_28_Slides.pptx" },
       { unit: "Unit 08", topic: "My Home", words: "bathroom · bedroom · kitchen · living room", page: 63, slides: 28, file: "media/preschool/lh2-pptx/Unit_08_My_Home_28_Slides.pptx" }
+    ], speakingTests: [
+      { num: 1, range: "Units 1–3", topics: "My Playground · Nature Fun · My Body", qs: 5, file: "media/preschool/speaking-tests/LH2_Speaking_Test_1_Units_1-3.pptx" },
+      { num: 2, range: "Units 4–6", topics: "Weather Fun · My Senses · Zoo Animals", qs: 6, file: "media/preschool/speaking-tests/LH2_Speaking_Test_2_Units_4-6.pptx" },
+      { num: 3, range: "Units 7–8 (Final)", topics: "Fun Shapes · My Home · Final Review", qs: 7, file: "media/preschool/speaking-tests/LH2_Speaking_Test_3_Units_7-8_Final.pptx" }
     ], pageAudio: {
       4:  [{ top: 10, label: "Theme Song — Little Hands", src: "media/preschool/lh2/LH2_Theme_Song.mp3" }],
       // Unit 1: My Playground (p.5-10)
@@ -259,6 +267,10 @@ window.FLIPBOOK_DATA = {
       { unit: "Unit 06", topic: "Fun Actions", words: "dancing · jumping · running · singing", page: 51, slides: 28, file: "media/preschool/lh3-pptx/Unit_06_Fun_Actions_28_Slides.pptx" },
       { unit: "Unit 07", topic: "My Clothes", words: "T-shirt · jacket · pants · shoes", page: 59, slides: 28, file: "media/preschool/lh3-pptx/Unit_07_My_Clothes_28_Slides.pptx" },
       { unit: "Unit 08", topic: "My Room", words: "in · on · under · vase", page: 67, slides: 28, file: "media/preschool/lh3-pptx/Unit_08_My_Room_28_Slides.pptx" }
+    ], speakingTests: [
+      { num: 1, range: "Units 1–3", topics: "My Feelings · My Things · Tick Tock Time", qs: 7, file: "media/preschool/speaking-tests/LH3_Speaking_Test_1_Units_1-3.pptx" },
+      { num: 2, range: "Units 4–6", topics: "Lunch Time · My Pets · Fun Actions", qs: 8, file: "media/preschool/speaking-tests/LH3_Speaking_Test_2_Units_4-6.pptx" },
+      { num: 3, range: "Units 7–8 (Final)", topics: "My Clothes · My Room · Final Review", qs: 8, file: "media/preschool/speaking-tests/LH3_Speaking_Test_3_Units_7-8_Final.pptx" }
     ], pageAudio: {
       4:  [{ top: 10, label: "Theme Song — Little Hands", src: "media/preschool/lh3/LH3_Theme_Song.mp3" }],
       // Unit 1: My Feelings (p.5-10)
