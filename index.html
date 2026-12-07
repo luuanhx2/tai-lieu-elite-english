@@ -65,6 +65,7 @@
     .pill.l2 { background: rgba(239,68,68,0.18); color: #f87171; border: 1px solid rgba(248,113,113,0.4); }
     .pill.shared { background: rgba(16,185,129,0.18); color: #34d399; border: 1px solid rgba(52,211,153,0.4); }
     .pill.preschool { background: rgba(236,72,153,0.18); color: #f472b6; border: 1px solid rgba(244,114,182,0.45); }
+    .pill.flashcards { background: rgba(245,158,11,0.18); color: #fbbf24; border: 1px solid rgba(251,191,36,0.45); }
 
     .shelf {
       display: grid;
@@ -114,6 +115,7 @@
     .book-card.l2 .open-btn { background: linear-gradient(135deg, #dc2626, #991b1b); }
     .book-card.shared .open-btn { background: linear-gradient(135deg, #059669, #047857); }
     .book-card.preschool .open-btn { background: linear-gradient(135deg, #ec4899, #be185d); }
+    .book-card.flashcards .open-btn { background: linear-gradient(135deg, #f59e0b, #d97706); color: #0b1120; }
     footer {
       text-align: center; padding: 24px; color: var(--muted); font-size: 12.5px;
       border-top: 1px solid var(--border);
@@ -126,8 +128,9 @@
     <h1>Tài Liệu Elite English</h1>
     <p>Kho Sách Điện Tử Tương Tác · Mầm Non (Preschool), Gateway IELTS &amp; Bộ Đề Thi Chuẩn Quốc Tế</p>
     <div class="tabs" id="tabs">
-      <button class="tab-btn active" data-filter="all">All Books (31)</button>
+      <button class="tab-btn active" data-filter="all">All Books (35)</button>
       <button class="tab-btn" data-filter="preschool">Preschool — Mầm Non (3)</button>
+      <button class="tab-btn" data-filter="flashcards">🃏 Flashcards A5 (4)</button>
       <button class="tab-btn" data-filter="l1">Level 1 — CEFR A2 (13)</button>
       <button class="tab-btn" data-filter="l2">Level 2 — CEFR A2+–B1 (13)</button>
       <button class="tab-btn" data-filter="exam">Tests &amp; Authentic Audio (10)</button>
@@ -140,7 +143,7 @@
 
   <footer>Tài Liệu Elite English · Thư Viện Flipbook Tổng Hợp (Mầm Non · Gateway IELTS Level 1 &amp; 2 · Placement Test)</footer>
 
-  <script src="books-data.js?v=20261207b"></script>
+  <script src="books-data.js?v=20261207c"></script>
   <script>
     const lib = document.getElementById('library');
     const books = window.FLIPBOOK_DATA.books;
@@ -165,6 +168,7 @@
     function render(filter) {
       let filtered = books;
       if (filter === 'preschool') filtered = books.filter(b => b.level === 'preschool');
+      else if (filter === 'flashcards') filtered = books.filter(b => b.level === 'flashcards');
       else if (filter === 'l1') filtered = books.filter(b => b.level === 'l1');
       else if (filter === 'l2') filtered = books.filter(b => b.level === 'l2');
       else if (filter === 'exam') filtered = books.filter(b => b.type === 'exam');
@@ -173,6 +177,7 @@
 
       const groups = [
         { key: 'preschool', label: 'Preschool — Mầm Non (Ages 3–6)', pill: 'PRESCHOOL · AGES 3–6' },
+        { key: 'flashcards', label: 'Flashcards A5 — Thẻ Từ Vựng & Chữ Cái (300 DPI)', pill: 'FLASHCARDS · A5 & A4 2-UP' },
         { key: 'l1', label: 'Level 1 — CEFR A2 (Foundation Communication)', pill: 'LEVEL 1 · A2' },
         { key: 'l2', label: 'Level 2 — CEFR A2+–B1 (Everyday & Academic Fluency)', pill: 'LEVEL 2 · A2+–B1' },
         { key: 'shared', label: 'Series Placement Test (CEFR A1+ → B1 Diagnostic)', pill: 'SHARED · PLACEMENT' }

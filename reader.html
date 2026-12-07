@@ -401,7 +401,7 @@
     <button class="btn" id="modeBtn">📖 2-Page</button>
   </div>
 
-  <script src="books-data.js?v=20261207b"></script>
+  <script src="books-data.js?v=20261207c"></script>
   <script src="answers-data.js?v=20261201m"></script>
   <script>
     pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
@@ -646,7 +646,18 @@
     }
     drawer.classList.add('closed');
 
-    if (!book.pptxPacks) document.getElementById('toggleMediaBtn').onclick = () => drawer.classList.toggle('closed');
+    if (book.printA4Pdf) {
+      const mBtn = document.getElementById('toggleMediaBtn');
+      const a4Link = document.createElement('a');
+      a4Link.className = 'btn primary';
+      a4Link.href = book.printA4Pdf;
+      a4Link.setAttribute('download', '');
+      a4Link.textContent = '🖨️ Tải bản in A4 2-Up';
+      mBtn.replaceWith(a4Link);
+      document.getElementById('downloadBtn').textContent = '⬇ PDF A5';
+    } else if (!book.pptxPacks) {
+      document.getElementById('toggleMediaBtn').onclick = () => drawer.classList.toggle('closed');
+    }
     document.getElementById('closeDrawerBtn').onclick = () => drawer.classList.add('closed');
 
     // Shared active inline audio controller so only 1 inline pill plays at a time

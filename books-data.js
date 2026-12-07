@@ -339,6 +339,12 @@ window.FLIPBOOK_DATA = {
       110: [{ top: 13, label: "Phonics -ot / -ox • hot, pot, box, fox", src: "media/preschool/lh3/PH_ot_ox.mp3" }],
       114: [{ top: 13, label: "Phonics -ug / -un • bug, hug, run, sun", src: "media/preschool/lh3/PH_ug_un.mp3" }],
       118: [{ top: 13, label: "Phonics -ud / -ut • bud, mud, cut, nut", src: "media/preschool/lh3/PH_ud_ut.mp3" }]
-    }}
+    }},
+
+    // FLASHCARDS — THẺ TỪ VỰNG & CHỮ CÁI A5 (300 DPI)
+    { id: "fc-little-hands-1", slug: "flashcards-little-hands-1", level: "flashcards", role: "student", type: "book", singlePageDefault: true, title: "Little Hands 1 — Flashcards A5", subtitle: "32 Double-Sided Cards (8 Units) · 300 DPI · A5 Single + A4 2-Up Print", cover: "covers/FC_LittleHands1.jpg", pdf: "books/flashcards/lh1-a5.pdf", printA4Pdf: "books/flashcards/lh1-a4-2up.pdf", badge: "🃏 32 Cards · 300 DPI" },
+    { id: "fc-little-hands-2", slug: "flashcards-little-hands-2", level: "flashcards", role: "student", type: "book", singlePageDefault: true, title: "Little Hands 2 — Flashcards A5", subtitle: "32 Double-Sided Cards (8 Units) · 300 DPI · A5 Single + A4 2-Up Print", cover: "covers/FC_LittleHands2.jpg", pdf: "books/flashcards/lh2-a5.pdf", printA4Pdf: "books/flashcards/lh2-a4-2up.pdf", badge: "🃏 32 Cards · 300 DPI" },
+    { id: "fc-little-hands-3", slug: "flashcards-little-hands-3", level: "flashcards", role: "student", type: "book", singlePageDefault: true, title: "Little Hands 3 — Flashcards A5", subtitle: "32 Double-Sided Cards (8 Units) · 300 DPI · A5 Single + A4 2-Up Print", cover: "covers/FC_LittleHands3.jpg", pdf: "books/flashcards/lh3-a5.pdf", printA4Pdf: "books/flashcards/lh3-a4-2up.pdf", badge: "🃏 32 Cards · 300 DPI" },
+    { id: "fc-alphabet-a-z", slug: "flashcards-alphabet-a-z", level: "flashcards", role: "student", type: "book", singlePageDefault: true, title: "Alphabet A–Z — Letter Flashcards A5", subtitle: "26 Double-Sided Letter Cards (A–Z + IPA + Vocab) · 300 DPI Print", cover: "covers/FC_Alphabet_AZ.jpg", pdf: "books/flashcards/alphabet-az-a5.pdf", printA4Pdf: "books/flashcards/alphabet-az-a4-2up.pdf", badge: "🔤 26 Cards · A–Z" }
   ]
 };
